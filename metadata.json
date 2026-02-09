@@ -1,0 +1,8 @@
+{
+  "name": "Lead Reactivation Pro",
+  "description": "High-converting landing page for Lead Reactivation System featuring an ROI calculator, AI strategist, and automated lead ingestion.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
